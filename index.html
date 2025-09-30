@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Document</title>
+</head>
+<body>
+    <script src="app.js"></script>
+  
+    <!-- Navigation -->
+  <header>
+    <nav>
+      <h1 class="logo">MyPortfolio</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <img src="Gemini_Generated_Image_bkn5v1bkn5v1bkn5.png" alt="Profile Photo" class="profile-pic">
+      <h2>Hello, I'm <span>SUSHANT KUMAR</span></h2>
+      <p>Frontend Developer | Web Designer</p>
+      <div class="hero-buttons">
+        <button onclick="scrollToSection('projects')">View My Work</button>
+        <a href="Sushant.resume (1).pdf" target="_blank" class="resume-btn">Download Resume</a>
+      </div>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/sushant-kumar-6b56b5286/"  target="_blank"><i class='bx bxl-linkedin-square' ></i></a>
+        <a href="https://github.com/SushantKumar238" target="_blank"><i class='bx bxl-github'></i></a>
+        <a href="https://instagram.com/imsushant7017" target="_blank"> <i class='bx bxl-instagram'></i>
+</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      Frontend Developer 
+I am a passionate web development  with 1 year of experience in creating responsive and user-friendly websites. My focus lies in frontend development, where I enjoy building clean and interactive designs using HTML, CSS, and JavaScript. With a growing understanding of UI/UX principles, I strive to design interfaces that are both visually appealing and easy to use. My dedication to learning and creativity drives me to keep improving and delivering better web experiences.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <div class="skill-bar">
+      <p>HTML</p>
+      <div class="progress"><div class="progress-fill" style="width:90%"></div></div>
+    </div>
+    <div class="skill-bar">
+      <p>CSS</p>
+      <div class="progress"><div class="progress-fill" style="width:85%"></div></div>
+    </div>
+    <div class="skill-bar">
+      <p>JavaScript</p>
+      <div class="progress"><div class="progress-fill" style="width:80%"></div></div>
+    </div>
+    <div class="skill-bar">
+      <p>React</p>
+      <div class="progress"><div class="progress-fill" style="width:70%"></div></div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-container">
+      <div class="project-card">
+        <h3>Spotify Clone</h3>
+        <p>A music player web app using HTML, CSS, and JS.</p>
+      </div>
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A responsive personal portfolio template.</p>
+      </div>
+      
+    </div>
+  </section>
+  <div class="contact" id="contact">
+  <!-- Centered Heading -->
+  <h2 class="contact-heading">Contact <span>Me</span></h2>
+
+  <div class="contact-container">
+    <!-- Left Side: Contact Text -->
+    <div class="contact-text">
+      <h4>Let's work Together</h4>
+      <p>💬 "I’m always excited to collaborate on new projects. Whether you have an idea, need a website, or want to bring your vision to life, feel free to reach out!"</p>
+
+      <div class="contact-list">
+        <li><i class='bx bxs-send'></i> krsushant43@gmail.com</li>
+        <li><i class='bx bxs-phone'></i> 8789181672</li>
+      </div>
+    </div>
+
+    <!-- Right Side: Contact Form -->
+    <div class="contact-form">
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+  <footer>
+    <p>© 2025 Your Name. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
